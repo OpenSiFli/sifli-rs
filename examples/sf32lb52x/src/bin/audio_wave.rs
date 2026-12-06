@@ -25,13 +25,13 @@ use sifli_hal::rcc::{ConfigBuilder, Dll, DllStage, Sysclk};
 use sifli_hal::time::mhz;
 use sifli_hal::usart::{Config as UartConfig, Uart};
 
-use display_driver::bus::QspiFlashBus;
 use display_driver::panel::reset::LCDResetOption;
 use display_driver::{ColorFormat, DisplayDriver};
 use display_driver_co5300::{
     Co5300,
     spec::{Co5300Spec, PanelSpec},
 };
+use display_driver_qspi::QspiFlashBus;
 
 use libm::{cosf, log10f, sinf, sqrtf};
 
